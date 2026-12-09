@@ -1,0 +1,12 @@
+Practical 17 - Structured Programming Concepts (26CSE0105)
+============================================================
+
+Aim:
+Write a C program to print a formatted multiplication table grid using nested loops.
+
+About This Practical:
+This practical prints a 6x6 product table with aligned columns using nested for loops and width-formatted printf().
+
+Files Included:
+- Practical17.c
+- practical17.txt

@@ -1,0 +1,12 @@
+Practical 26 - Structured Programming Concepts (26CSE0105)
+============================================================
+
+Aim:
+Write a C program using an array of structures to store and display student records.
+
+About This Practical:
+This practical defines a Student structure (roll, name, marks), reads records for n students into a structure array, and prints all details.
+
+Files Included:
+- Practical26.c
+- practical26.txt

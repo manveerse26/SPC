@@ -1,0 +1,12 @@
+Practical 24 - Structured Programming Concepts (26CSE0105)
+============================================================
+
+Aim:
+Write a C program to perform matrix multiplication on two 2D matrices after checking dimension compatibility.
+
+About This Practical:
+This practical checks whether c1 == r2 for two matrices, computes their product via three nested loops, and prints the resulting matrix.
+
+Files Included:
+- Practical24.c
+- practical24.txt

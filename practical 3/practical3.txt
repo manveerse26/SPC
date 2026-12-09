@@ -1,0 +1,12 @@
+Practical 3 - Structured Programming Concepts (26CSE0105)
+============================================================
+
+Aim:
+Write a C program demonstrating preprocessor directives (#define) for symbolic constants and function-like macros.
+
+About This Practical:
+This practical demonstrates #define constants (PI, MAX) and a square macro SQR(x) to calculate a circle's area and display macro values and commented-out code.
+
+Files Included:
+- Practical3.c
+- practical3.txt

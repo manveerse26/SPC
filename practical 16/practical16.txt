@@ -1,0 +1,12 @@
+Practical 16 - Structured Programming Concepts (26CSE0105)
+============================================================
+
+Aim:
+Write a C program to print star patterns using nested loops.
+
+About This Practical:
+This practical uses nested for loops to print a left-aligned star triangle and a right-aligned (space-padded) star triangle.
+
+Files Included:
+- Practical16.c
+- practical16.txt

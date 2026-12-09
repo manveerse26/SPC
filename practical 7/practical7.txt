@@ -1,0 +1,12 @@
+Practical 7 - Structured Programming Concepts (26CSE0105)
+============================================================
+
+Aim:
+Write a C program demonstrating arithmetic, relational, logical, assignment, increment/decrement, and bitwise operators.
+
+About This Practical:
+This practical exercises arithmetic, relational, logical, compound assignment (+=), prefix increment/decrement, and bitwise (&, |, ^, <<, >>) operators on integer variables.
+
+Files Included:
+- Practical7.c
+- practical7.txt

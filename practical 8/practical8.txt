@@ -1,0 +1,12 @@
+Practical 8 - Structured Programming Concepts (26CSE0105)
+============================================================
+
+Aim:
+Write a C program to find the maximum of three numbers using the ternary operator and demonstrate explicit type casting.
+
+About This Practical:
+This practical reads three integers, finds the largest using nested ternary (?:) expressions, and shows explicit type casting between int, float, and char.
+
+Files Included:
+- Practical8.c
+- practical8.txt

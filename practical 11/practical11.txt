@@ -1,0 +1,12 @@
+Practical 11 - Structured Programming Concepts (26CSE0105)
+============================================================
+
+Aim:
+Write a C program to calculate the sum of the first n natural numbers using a while loop.
+
+About This Practical:
+This practical reads a positive integer n and accumulates the sum from 1 to n iteratively using a while loop.
+
+Files Included:
+- Practical11.c
+- practical11.txt

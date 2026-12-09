@@ -1,0 +1,12 @@
+Practical 15 - Structured Programming Concepts (26CSE0105)
+============================================================
+
+Aim:
+Write a C program to check whether a character is a vowel or consonant and classify a number using switch statements.
+
+About This Practical:
+This practical uses a switch statement to check uppercase/lowercase vowels vs. consonants and nested switch statements to classify numbers as positive, negative, or zero.
+
+Files Included:
+- Practical15.c
+- practical15.txt

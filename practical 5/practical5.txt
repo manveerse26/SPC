@@ -1,0 +1,12 @@
+Practical 5 - Structured Programming Concepts (26CSE0105)
+============================================================
+
+Aim:
+Write a C program demonstrating variables, constants, global scope, local scope, and block scope in C.
+
+About This Practical:
+This practical illustrates global variables, local variables inside main(), const values, and inner block scope ({ ... }) in C.
+
+Files Included:
+- Practical5.c
+- practical5.txt

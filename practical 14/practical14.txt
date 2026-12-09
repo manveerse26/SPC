@@ -1,0 +1,12 @@
+Practical 14 - Structured Programming Concepts (26CSE0105)
+============================================================
+
+Aim:
+Write a C program to generate the Fibonacci series up to n terms using a for loop.
+
+About This Practical:
+This practical prints the first n terms of the Fibonacci sequence starting from 0 and 1 using a for loop.
+
+Files Included:
+- Practical14.c
+- practical14.txt

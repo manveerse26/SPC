@@ -1,0 +1,12 @@
+Practical 21 - Structured Programming Concepts (26CSE0105)
+============================================================
+
+Aim:
+Write a C program demonstrating C storage classes: auto, static, extern, and register.
+
+About This Practical:
+This practical contrasts auto (re-initialized per call), static (persists across calls), extern (global linkage), and register storage classes in C.
+
+Files Included:
+- Practical21.c
+- practical21.txt

@@ -1,0 +1,12 @@
+Practical 23 - Structured Programming Concepts (26CSE0105)
+============================================================
+
+Aim:
+Write a C program to find and display duplicate elements in a 1D array.
+
+About This Practical:
+This practical scans a 1D array with nested loops and a visited tracker array to identify and print repeated elements once.
+
+Files Included:
+- Practical23.c
+- practical23.txt

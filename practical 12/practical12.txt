@@ -1,0 +1,12 @@
+Practical 12 - Structured Programming Concepts (26CSE0105)
+============================================================
+
+Aim:
+Write a C program to check whether a given number is an Armstrong number using loops.
+
+About This Practical:
+This practical counts the digits of an integer, raises each digit to the power of the digit count using a loop, and checks if the sum equals the original number.
+
+Files Included:
+- Practical12.c
+- practical12.txt

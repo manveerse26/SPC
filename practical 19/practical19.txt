@@ -1,0 +1,12 @@
+Practical 19 - Structured Programming Concepts (26CSE0105)
+============================================================
+
+Aim:
+Write a C program using a user-defined function to find and print all prime numbers within a given interval.
+
+About This Practical:
+This practical defines an isPrime() helper function and calls it across a user-specified range [low, high] to display all prime numbers.
+
+Files Included:
+- Practical19.c
+- practical19.txt

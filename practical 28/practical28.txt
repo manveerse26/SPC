@@ -1,0 +1,12 @@
+Practical 28 - Structured Programming Concepts (26CSE0105)
+============================================================
+
+Aim:
+Write a C program using structures to add two complex numbers (real and imaginary parts).
+
+About This Practical:
+This practical defines a Complex structure with real and imaginary float fields and prints the sum of two complex numbers.
+
+Files Included:
+- Practical28.c
+- practical28.txt

@@ -1,0 +1,12 @@
+Practical 4 - Structured Programming Concepts (26CSE0105)
+============================================================
+
+Aim:
+Write a C program to read and display student details and calculate total and average marks across three subjects.
+
+About This Practical:
+This practical takes user input for name, age, and three subject marks using scanf() and printf(), then computes and prints total and average marks.
+
+Files Included:
+- Practical4.c
+- practical4.txt

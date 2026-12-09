@@ -1,0 +1,12 @@
+Practical 27 - Structured Programming Concepts (26CSE0105)
+============================================================
+
+Aim:
+Write a C program using structures to add two distances given in feet and inches, normalizing inches to feet.
+
+About This Practical:
+This practical defines a Distance structure, adds two distances, converts every 12 inches into 1 foot, and prints the normalized total.
+
+Files Included:
+- Practical27.c
+- practical27.txt

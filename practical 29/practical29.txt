@@ -1,0 +1,12 @@
+Practical 29 - Structured Programming Concepts (26CSE0105)
+============================================================
+
+Aim:
+Write a C program combining an array of structures with an array inside a structure for employee salary records.
+
+About This Practical:
+This practical uses a 3-month salary array inside an Employee structure inside a 5-element array to calculate and display each employee's 3-month total.
+
+Files Included:
+- Practical29.c
+- practical29.txt

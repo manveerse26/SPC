@@ -1,0 +1,12 @@
+Practical 10 - Structured Programming Concepts (26CSE0105)
+============================================================
+
+Aim:
+Write a C program to assign student grades using if-else-if ladder and print remarks using a switch statement.
+
+About This Practical:
+This practical validates marks between 0 and 100, maps marks to grades A through F via if-else-if, and prints a corresponding remark using a switch block.
+
+Files Included:
+- Practical10.c
+- practical10.txt

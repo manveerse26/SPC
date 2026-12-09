@@ -1,0 +1,12 @@
+Practical 30 - Structured Programming Concepts (26CSE0105)
+============================================================
+
+Aim:
+Write a menu-driven C program demonstrating string operations: strlen, strcpy, strcat, strcmp, and strrev.
+
+About This Practical:
+This practical provides a switch-based menu to test string length, copying, concatenation, comparison, and custom string reversal using <string.h>.
+
+Files Included:
+- Practical30.c
+- practical30.txt

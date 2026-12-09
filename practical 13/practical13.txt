@@ -1,0 +1,12 @@
+Practical 13 - Structured Programming Concepts (26CSE0105)
+============================================================
+
+Aim:
+Write a C program to count the total number of digits and reverse a given integer using a while loop.
+
+About This Practical:
+This practical extracts digits from a number using modulo and division in a while loop to count digits and build the reversed number.
+
+Files Included:
+- Practical13.c
+- practical13.txt

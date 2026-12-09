@@ -1,0 +1,12 @@
+Practical 18 - Structured Programming Concepts (26CSE0105)
+============================================================
+
+Aim:
+Write a C program demonstrating Fibonacci generation along with break, continue, and goto control statements.
+
+About This Practical:
+This practical generates the first 10 Fibonacci numbers, sums even numbers up to N using continue, and demonstrates early loop exit with break and label jump with goto.
+
+Files Included:
+- Practical18.c
+- practical18.txt

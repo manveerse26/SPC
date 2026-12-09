@@ -1,0 +1,12 @@
+Practical 22 - Structured Programming Concepts (26CSE0105)
+============================================================
+
+Aim:
+Write a C program to compute student marks statistics using a 1D array and add two 2x2 matrices using a 2D array.
+
+About This Practical:
+This practical reads marks into a 1D array to compute total, average, highest, and lowest scores, and adds two 2x2 matrices using a 2D array.
+
+Files Included:
+- Practical22.c
+- practical22.txt

@@ -1,0 +1,12 @@
+Practical 20 - Structured Programming Concepts (26CSE0105)
+============================================================
+
+Aim:
+Write a C program implementing user-defined functions for factorial, prime checking, and call-by-reference swapping.
+
+About This Practical:
+This practical demonstrates functions returning values (factorial(), checkPrime()) and a swap() function using pointers to exchange two integer values.
+
+Files Included:
+- Practical20.c
+- practical20.txt

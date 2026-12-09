@@ -1,0 +1,12 @@
+Practical 2 - Structured Programming Concepts (26CSE0105)
+============================================================
+
+Aim:
+Write a C program demonstrating single-line and multi-line comments along with basic output statements.
+
+About This Practical:
+This practical shows how to write single-line (//) and multi-line (/* ... */) comments in C and print multiple lines of text using printf().
+
+Files Included:
+- Practical2.c
+- practical2.txt

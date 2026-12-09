@@ -1,0 +1,12 @@
+Practical 25 - Structured Programming Concepts (26CSE0105)
+============================================================
+
+Aim:
+Write a C program to find and display the transpose of a 2D matrix.
+
+About This Practical:
+This practical reads an r x c matrix and swaps row and column indices into a transpose matrix of size c x r.
+
+Files Included:
+- Practical25.c
+- practical25.txt

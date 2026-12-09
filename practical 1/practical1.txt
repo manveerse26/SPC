@@ -1,0 +1,12 @@
+Practical 1 - Structured Programming Concepts (26CSE0105)
+============================================================
+
+Aim:
+Write a basic C program to display 'Hello, World!' on the standard output screen.
+
+About This Practical:
+This practical introduces the minimal structure of a C program using #include <stdio.h>, the main() function, and printf() to print a greeting message.
+
+Files Included:
+- Practical1.c
+- practical1.txt

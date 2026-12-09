@@ -1,0 +1,12 @@
+Practical 9 - Structured Programming Concepts (26CSE0105)
+============================================================
+
+Aim:
+Write a C program to evaluate mathematical and physics formulas using arithmetic expressions and <math.h> functions.
+
+About This Practical:
+This practical computes V = u + at, S = ut + 0.5*a*t^2, T = 2a + sqrt(b) + 9c, and H = sqrt(b^2 + p^2) using standard input and sqrt() from <math.h>.
+
+Files Included:
+- Practical9.c
+- practical9.txt

@@ -1,0 +1,12 @@
+Practical 6 - Structured Programming Concepts (26CSE0105)
+============================================================
+
+Aim:
+Write a C program demonstrating primitive data types, type modifiers, sizeof operator, and basic arithmetic operations.
+
+About This Practical:
+This practical prints byte sizes using sizeof() for char, short, int, long, unsigned, float, double, and long double, and performs basic arithmetic on integers.
+
+Files Included:
+- Practical6.c
+- practical6.txt
